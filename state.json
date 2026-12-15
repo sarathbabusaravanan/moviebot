@@ -1,5 +1,8 @@
 {
   "alerted": [
+    "BookMyShow|Devi Cineplex, Anna Salai|21 Dec",
+    "BookMyShow|Devi Cineplex, Anna Salai|22 Dec",
+    "BookMyShow|Devi Cineplex, Anna Salai|23 Dec",
     "BookMyShow|PVR Aerohub, Airport|17 Dec",
     "BookMyShow|PVR Aerohub, Airport|18 Dec",
     "BookMyShow|PVR Grand Mall, Velachery|17 Dec",
@@ -7,6 +10,10 @@
     "BookMyShow|PVR Grand Mall, Velachery|19 Dec",
     "BookMyShow|PVR Grand Mall, Velachery|20 Dec",
     "BookMyShow|PVR Palazzo, Nexus Vijaya Mall|17 Dec",
-    "BookMyShow|PVR Palazzo, Nexus Vijaya Mall|18 Dec"
+    "BookMyShow|PVR Palazzo, Nexus Vijaya Mall|18 Dec",
+    "BookMyShow|PVR VR Mall, Anna Nagar|17 Dec",
+    "BookMyShow|PVR VR Mall, Anna Nagar|18 Dec",
+    "BookMyShow|PVR VR Mall, Anna Nagar|19 Dec",
+    "BookMyShow|PVR VR Mall, Anna Nagar|20 Dec"
   ]
 }
